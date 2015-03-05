@@ -1,4 +1,4 @@
-Welcome to the kano-screenshot wiki!
+### Welcome to the kano-screenshot wiki!
 
 * [Introduction](https://github.com/KanoComputing/kano-screenshot/wiki/Introduction)
 * [Development](https://github.com/KanoComputing/kano-screenshot/wiki/Development)
