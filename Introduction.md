@@ -19,7 +19,11 @@ Binaries:
 
 ### Other environments
 
-If you want to use kano-screenshot on different operating systems like Raspbian, you need to install the development tools ```build-essential``` and RaspberryPI firmware development files ```libraspberrypi-dev```. You can always invoke ```debuild``` which will resolve all build depencies for you.
+If you want to use kano-screenshot on different operating systems like Raspbian, you need to install the development tools ```build-essential```, RaspberryPI firmware development files ```libraspberrypi-dev```, and x11 development library ```libx11-dev```. You can always invoke ```debuild``` which will resolve all build depencies for you.
+
+`sudo apt install build-essential libraspberrypi-dev libx11-dev`
+
+Run ```make``` in the top folder. If successful, the compiled files should now be in your ```src``` folder as ```kano-screenshot``` and ```kano-screencapture```
 
 It is also possible to build on an i686 Linux system using an ARM root jail.
 
